@@ -1,0 +1,140 @@
+import type { KanaChar } from "@/types/curriculum";
+
+export const KATAKANA: KanaChar[] = [
+  // Vowels
+  { id: "kt_a", char: "ア", romaji: "a", type: "katakana", group: "vowels" },
+  { id: "kt_i", char: "イ", romaji: "i", type: "katakana", group: "vowels" },
+  { id: "kt_u", char: "ウ", romaji: "u", type: "katakana", group: "vowels" },
+  { id: "kt_e", char: "エ", romaji: "e", type: "katakana", group: "vowels" },
+  { id: "kt_o", char: "オ", romaji: "o", type: "katakana", group: "vowels" },
+  // K-row
+  { id: "kt_ka", char: "カ", romaji: "ka", type: "katakana", group: "k" },
+  { id: "kt_ki", char: "キ", romaji: "ki", type: "katakana", group: "k" },
+  { id: "kt_ku", char: "ク", romaji: "ku", type: "katakana", group: "k" },
+  { id: "kt_ke", char: "ケ", romaji: "ke", type: "katakana", group: "k" },
+  { id: "kt_ko", char: "コ", romaji: "ko", type: "katakana", group: "k" },
+  // S-row
+  { id: "kt_sa", char: "サ", romaji: "sa", type: "katakana", group: "s" },
+  { id: "kt_shi", char: "シ", romaji: "shi", type: "katakana", group: "s" },
+  { id: "kt_su", char: "ス", romaji: "su", type: "katakana", group: "s" },
+  { id: "kt_se", char: "セ", romaji: "se", type: "katakana", group: "s" },
+  { id: "kt_so", char: "ソ", romaji: "so", type: "katakana", group: "s" },
+  // T-row
+  { id: "kt_ta", char: "タ", romaji: "ta", type: "katakana", group: "t" },
+  { id: "kt_chi", char: "チ", romaji: "chi", type: "katakana", group: "t" },
+  { id: "kt_tsu", char: "ツ", romaji: "tsu", type: "katakana", group: "t" },
+  { id: "kt_te", char: "テ", romaji: "te", type: "katakana", group: "t" },
+  { id: "kt_to", char: "ト", romaji: "to", type: "katakana", group: "t" },
+  // N-row
+  { id: "kt_na", char: "ナ", romaji: "na", type: "katakana", group: "n" },
+  { id: "kt_ni", char: "ニ", romaji: "ni", type: "katakana", group: "n" },
+  { id: "kt_nu", char: "ヌ", romaji: "nu", type: "katakana", group: "n" },
+  { id: "kt_ne", char: "ネ", romaji: "ne", type: "katakana", group: "n" },
+  { id: "kt_no", char: "ノ", romaji: "no", type: "katakana", group: "n" },
+  // H-row
+  { id: "kt_ha", char: "ハ", romaji: "ha", type: "katakana", group: "h" },
+  { id: "kt_hi", char: "ヒ", romaji: "hi", type: "katakana", group: "h" },
+  { id: "kt_fu", char: "フ", romaji: "fu", type: "katakana", group: "h" },
+  { id: "kt_he", char: "ヘ", romaji: "he", type: "katakana", group: "h" },
+  { id: "kt_ho", char: "ホ", romaji: "ho", type: "katakana", group: "h" },
+  // M-row
+  { id: "kt_ma", char: "マ", romaji: "ma", type: "katakana", group: "m" },
+  { id: "kt_mi", char: "ミ", romaji: "mi", type: "katakana", group: "m" },
+  { id: "kt_mu", char: "ム", romaji: "mu", type: "katakana", group: "m" },
+  { id: "kt_me", char: "メ", romaji: "me", type: "katakana", group: "m" },
+  { id: "kt_mo", char: "モ", romaji: "mo", type: "katakana", group: "m" },
+  // Y-row
+  { id: "kt_ya", char: "ヤ", romaji: "ya", type: "katakana", group: "y" },
+  { id: "kt_yu", char: "ユ", romaji: "yu", type: "katakana", group: "y" },
+  { id: "kt_yo", char: "ヨ", romaji: "yo", type: "katakana", group: "y" },
+  // R-row
+  { id: "kt_ra", char: "ラ", romaji: "ra", type: "katakana", group: "r" },
+  { id: "kt_ri", char: "リ", romaji: "ri", type: "katakana", group: "r" },
+  { id: "kt_ru", char: "ル", romaji: "ru", type: "katakana", group: "r" },
+  { id: "kt_re", char: "レ", romaji: "re", type: "katakana", group: "r" },
+  { id: "kt_ro", char: "ロ", romaji: "ro", type: "katakana", group: "r" },
+  // W-row
+  { id: "kt_wa", char: "ワ", romaji: "wa", type: "katakana", group: "w" },
+  { id: "kt_wo", char: "ヲ", romaji: "wo", type: "katakana", group: "w" },
+  // N
+  { id: "kt_n", char: "ン", romaji: "n", type: "katakana", group: "special" },
+  // G-row (dakuten)
+  { id: "kt_ga", char: "ガ", romaji: "ga", type: "katakana", group: "g" },
+  { id: "kt_gi", char: "ギ", romaji: "gi", type: "katakana", group: "g" },
+  { id: "kt_gu", char: "グ", romaji: "gu", type: "katakana", group: "g" },
+  { id: "kt_ge", char: "ゲ", romaji: "ge", type: "katakana", group: "g" },
+  { id: "kt_go", char: "ゴ", romaji: "go", type: "katakana", group: "g" },
+  // Z-row
+  { id: "kt_za", char: "ザ", romaji: "za", type: "katakana", group: "z" },
+  { id: "kt_ji", char: "ジ", romaji: "ji", type: "katakana", group: "z" },
+  { id: "kt_zu", char: "ズ", romaji: "zu", type: "katakana", group: "z" },
+  { id: "kt_ze", char: "ゼ", romaji: "ze", type: "katakana", group: "z" },
+  { id: "kt_zo", char: "ゾ", romaji: "zo", type: "katakana", group: "z" },
+  // D-row
+  { id: "kt_da", char: "ダ", romaji: "da", type: "katakana", group: "d" },
+  { id: "kt_di", char: "ヂ", romaji: "di", type: "katakana", group: "d" },
+  { id: "kt_du", char: "ヅ", romaji: "du", type: "katakana", group: "d" },
+  { id: "kt_de", char: "デ", romaji: "de", type: "katakana", group: "d" },
+  { id: "kt_do", char: "ド", romaji: "do", type: "katakana", group: "d" },
+  // B-row
+  { id: "kt_ba", char: "バ", romaji: "ba", type: "katakana", group: "b" },
+  { id: "kt_bi", char: "ビ", romaji: "bi", type: "katakana", group: "b" },
+  { id: "kt_bu", char: "ブ", romaji: "bu", type: "katakana", group: "b" },
+  { id: "kt_be", char: "ベ", romaji: "be", type: "katakana", group: "b" },
+  { id: "kt_bo", char: "ボ", romaji: "bo", type: "katakana", group: "b" },
+  // P-row (handakuten)
+  { id: "kt_pa", char: "パ", romaji: "pa", type: "katakana", group: "p" },
+  { id: "kt_pi", char: "ピ", romaji: "pi", type: "katakana", group: "p" },
+  { id: "kt_pu", char: "プ", romaji: "pu", type: "katakana", group: "p" },
+  { id: "kt_pe", char: "ペ", romaji: "pe", type: "katakana", group: "p" },
+  { id: "kt_po", char: "ポ", romaji: "po", type: "katakana", group: "p" },
+  // Combinations
+  { id: "kt_kya", char: "キャ", romaji: "kya", type: "katakana", group: "combination" },
+  { id: "kt_kyu", char: "キュ", romaji: "kyu", type: "katakana", group: "combination" },
+  { id: "kt_kyo", char: "キョ", romaji: "kyo", type: "katakana", group: "combination" },
+  { id: "kt_sha", char: "シャ", romaji: "sha", type: "katakana", group: "combination" },
+  { id: "kt_shu", char: "シュ", romaji: "shu", type: "katakana", group: "combination" },
+  { id: "kt_sho", char: "ショ", romaji: "sho", type: "katakana", group: "combination" },
+  { id: "kt_cha", char: "チャ", romaji: "cha", type: "katakana", group: "combination" },
+  { id: "kt_chu", char: "チュ", romaji: "chu", type: "katakana", group: "combination" },
+  { id: "kt_cho", char: "チョ", romaji: "cho", type: "katakana", group: "combination" },
+  { id: "kt_nya", char: "ニャ", romaji: "nya", type: "katakana", group: "combination" },
+  { id: "kt_nyu", char: "ニュ", romaji: "nyu", type: "katakana", group: "combination" },
+  { id: "kt_nyo", char: "ニョ", romaji: "nyo", type: "katakana", group: "combination" },
+  { id: "kt_hya", char: "ヒャ", romaji: "hya", type: "katakana", group: "combination" },
+  { id: "kt_hyu", char: "ヒュ", romaji: "hyu", type: "katakana", group: "combination" },
+  { id: "kt_hyo", char: "ヒョ", romaji: "hyo", type: "katakana", group: "combination" },
+  { id: "kt_mya", char: "ミャ", romaji: "mya", type: "katakana", group: "combination" },
+  { id: "kt_myu", char: "ミュ", romaji: "myu", type: "katakana", group: "combination" },
+  { id: "kt_myo", char: "ミョ", romaji: "myo", type: "katakana", group: "combination" },
+  { id: "kt_rya", char: "リャ", romaji: "rya", type: "katakana", group: "combination" },
+  { id: "kt_ryu", char: "リュ", romaji: "ryu", type: "katakana", group: "combination" },
+  { id: "kt_ryo", char: "リョ", romaji: "ryo", type: "katakana", group: "combination" },
+  { id: "kt_gya", char: "ギャ", romaji: "gya", type: "katakana", group: "combination" },
+  { id: "kt_gyu", char: "ギュ", romaji: "gyu", type: "katakana", group: "combination" },
+  { id: "kt_gyo", char: "ギョ", romaji: "gyo", type: "katakana", group: "combination" },
+  { id: "kt_ja", char: "ジャ", romaji: "ja", type: "katakana", group: "combination" },
+  { id: "kt_ju", char: "ジュ", romaji: "ju", type: "katakana", group: "combination" },
+  { id: "kt_jo", char: "ジョ", romaji: "jo", type: "katakana", group: "combination" },
+  { id: "kt_bya", char: "ビャ", romaji: "bya", type: "katakana", group: "combination" },
+  { id: "kt_byu", char: "ビュ", romaji: "byu", type: "katakana", group: "combination" },
+  { id: "kt_byo", char: "ビョ", romaji: "byo", type: "katakana", group: "combination" },
+  { id: "kt_pya", char: "ピャ", romaji: "pya", type: "katakana", group: "combination" },
+  { id: "kt_pyu", char: "ピュ", romaji: "pyu", type: "katakana", group: "combination" },
+  { id: "kt_pyo", char: "ピョ", romaji: "pyo", type: "katakana", group: "combination" },
+  // Extended (foreign sounds)
+  { id: "kt_fa", char: "ファ", romaji: "fa", type: "katakana", group: "extended" },
+  { id: "kt_fi", char: "フィ", romaji: "fi", type: "katakana", group: "extended" },
+  { id: "kt_fe", char: "フェ", romaji: "fe", type: "katakana", group: "extended" },
+  { id: "kt_fo", char: "フォ", romaji: "fo", type: "katakana", group: "extended" },
+  { id: "kt_wi", char: "ウィ", romaji: "wi", type: "katakana", group: "extended" },
+  { id: "kt_we", char: "ウェ", romaji: "we", type: "katakana", group: "extended" },
+  { id: "kt_va", char: "ヴァ", romaji: "va", type: "katakana", group: "extended" },
+];
+
+export const KATAKANA_GROUPS = [
+  "vowels", "k", "s", "t", "n", "h", "m", "y", "r", "w", "special",
+  "g", "z", "d", "b", "p", "combination", "extended",
+] as const;
+
+export const KATAKANA_BY_ID = new Map(KATAKANA.map((c) => [c.id, c]));
